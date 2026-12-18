@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F2EC" />
+
+  <!-- Subtle backdrop circle -->
+  <circle cx="400" cy="225" r="158" fill="#EAE6DC" />
+
+  <!-- Organized shelf / rack rails -->
+  <line x1="184" y1="322" x2="616" y2="322" stroke="#27272A" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="210" y1="226" x2="590" y2="226" stroke="#C8BFB0" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Bottom left storage box -->
+  <rect x="218" y="226" width="128" height="96" rx="6" fill="#FFFFFF" stroke="#27272A" stroke-width="2.3" />
+  <rect x="262" y="226" width="40" height="24" fill="#D8C7B4" stroke="#27272A" stroke-width="2" />
+  <line x1="238" y1="296" x2="276" y2="296" stroke="#C8BFB0" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Bottom center teal box -->
+  <rect x="358" y="214" width="132" height="108" rx="6" fill="#0F5257" stroke="#27272A" stroke-width="2.3" />
+  <rect x="404" y="214" width="40" height="24" fill="#5C8D8F" stroke="#27272A" stroke-width="2" />
+  <rect x="378" y="284" width="42" height="18" rx="3" fill="#D9EBEB" />
+
+  <!-- Bottom right tall container -->
+  <rect x="502" y="238" width="84" height="84" rx="6" fill="#D8C7B4" stroke="#27272A" stroke-width="2.3" />
+  <line x1="524" y1="258" x2="564" y2="258" stroke="#27272A" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Top stacked box left -->
+  <rect x="242" y="134" width="104" height="92" rx="6" fill="#EBF3F3" stroke="#27272A" stroke-width="2.3" />
+  <rect x="276" y="134" width="36" height="20" fill="#5C8D8F" stroke="#27272A" stroke-width="2" />
+
+  <!-- Top stacked parcel right -->
+  <rect x="372" y="120" width="96" height="94" rx="6" fill="#FFFFFF" stroke="#27272A" stroke-width="2.3" />
+  <rect x="404" y="120" width="32" height="20" fill="#D8C7B4" stroke="#27272A" stroke-width="2" />
+  <line x1="392" y1="186" x2="432" y2="186" stroke="#C8BFB0" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Minimal stock-verified badge -->
+  <circle cx="536" cy="166" r="28" fill="#FFFFFF" stroke="#0F5257" stroke-width="2.4" />
+  <path
+    d="M524 166 L532 174 L548 158"
+    stroke="#0F5257"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

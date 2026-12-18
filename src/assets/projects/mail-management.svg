@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F2EC" />
+
+  <!-- Subtle backdrop circle -->
+  <circle cx="400" cy="225" r="158" fill="#EAE6DC" />
+
+  <!-- Back organized folder -->
+  <path
+    d="M232 146 H334 L356 168 H568 C576 168 582 174 582 182 V314 C582 322 576 328 568 328 H232 C224 328 218 322 218 314 V160 C218 152 224 146 232 146 Z"
+    fill="#D8C7B4"
+    stroke="#27272A"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Folder divider / stacked mail cards inside -->
+  <rect x="246" y="130" width="290" height="150" rx="8" fill="#FFFFFF" stroke="#27272A" stroke-width="2.2" />
+  <line x1="274" y1="158" x2="380" y2="158" stroke="#C8BFB0" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="504" cy="158" r="7" fill="#0F5257" />
+
+  <!-- Front main envelope -->
+  <rect x="274" y="182" width="268" height="162" rx="10" fill="#FFFFFF" stroke="#27272A" stroke-width="2.4" />
+  <path
+    d="M276 188 L408 274 L540 188"
+    fill="#EBF3F3"
+    stroke="#27272A"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <line x1="278" y1="340" x2="364" y2="254" stroke="#C8BFB0" stroke-width="2" stroke-linecap="round" />
+  <line x1="538" y1="340" x2="452" y2="254" stroke="#C8BFB0" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Secondary floating envelope / message card -->
+  <g transform="rotate(-7 238 250)">
+    <rect x="176" y="216" width="136" height="90" rx="8" fill="#0F5257" stroke="#27272A" stroke-width="2.2" />
+    <path d="M178 222 L244 266 L310 222" stroke="#D9EBEB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Subtle status dots top-right -->
+  <circle cx="584" cy="140" r="10" fill="#0F5257" />
+  <circle cx="614" cy="140" r="6" fill="#5C8D8F" />
+</svg>

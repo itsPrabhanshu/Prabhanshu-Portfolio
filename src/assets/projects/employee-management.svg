@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#F4F2EC" />
+
+  <!-- Subtle backdrop circle -->
+  <circle cx="400" cy="225" r="158" fill="#EAE6DC" />
+
+  <!-- Subtle connecting directory line -->
+  <path d="M272 226 H528" stroke="#C8BFB0" stroke-width="2" stroke-dasharray="5 6" />
+
+  <!-- Left profile card -->
+  <rect x="192" y="156" width="144" height="170" rx="12" fill="#FFFFFF" stroke="#27272A" stroke-width="2.2" />
+  <circle cx="264" cy="204" r="22" fill="#D8C7B4" stroke="#27272A" stroke-width="2" />
+  <path
+    d="M228 264 C228 245, 244 234, 264 234 C284 234, 300 245, 300 264"
+    fill="#EBF3F3"
+    stroke="#27272A"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <line x1="230" y1="288" x2="298" y2="288" stroke="#C8BFB0" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="242" y1="302" x2="286" y2="302" stroke="#D8C7B4" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Right profile card -->
+  <rect x="464" y="156" width="144" height="170" rx="12" fill="#FFFFFF" stroke="#27272A" stroke-width="2.2" />
+  <circle cx="536" cy="204" r="22" fill="#5C8D8F" stroke="#27272A" stroke-width="2" />
+  <path
+    d="M500 264 C500 245, 516 234, 536 234 C556 234, 572 245, 572 264"
+    fill="#EBF3F3"
+    stroke="#27272A"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <line x1="502" y1="288" x2="570" y2="288" stroke="#C8BFB0" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="514" y1="302" x2="558" y2="302" stroke="#D8C7B4" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Center elevated primary profile card -->
+  <rect x="316" y="116" width="168" height="206" rx="14" fill="#0F5257" stroke="#27272A" stroke-width="2.4" />
+  <circle cx="400" cy="176" r="26" fill="#FFFFFF" stroke="#27272A" stroke-width="2" />
+  <path
+    d="M358 244 C358 221, 376 208, 400 208 C424 208, 442 221, 442 244"
+    fill="#D9EBEB"
+    stroke="#27272A"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <line x1="360" y1="274" x2="440" y2="274" stroke="#D9EBEB" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="376" y1="290" x2="424" y2="290" stroke="#5C8D8F" stroke-width="2.5" stroke-linecap="round" />
+</svg>
